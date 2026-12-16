@@ -15,7 +15,7 @@ a{color:inherit}
 .hero{background:var(--hero);color:var(--hero-ink);padding:1.25rem 0 3.5rem}
 .top{padding-bottom:1rem}
 .brand{display:flex;align-items:center;gap:1rem;text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(2rem,7.5vw,4.4rem);line-height:.95;letter-spacing:.03em;text-transform:uppercase}
-.brand img{width:clamp(64px,14vw,112px);height:auto;border-radius:50%;background:#f2f5f8;padding:3px;flex:none}
+.brand img{width:clamp(64px,14vw,112px);height:auto;flex:none}
 .inner .brand{font-size:clamp(1.5rem,4.5vw,2.4rem)}
 .inner .brand img{width:clamp(48px,9vw,68px)}
 .menu{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding:.9rem 0 2.5rem;border-bottom:1px solid #2c3d4e;margin-bottom:2.5rem}
@@ -32,7 +32,7 @@ a{color:inherit}
 .btn:hover{background:#93c7f7}
 .btn.alt{background:transparent;color:var(--hero-ink);border:1px solid var(--hero-muted)}
 .btn.alt:hover{background:rgba(255,255,255,.08)}
-.logo{width:min(72vw,300px);aspect-ratio:1;justify-self:center;background:#f2f5f8;border-radius:50%;padding:.6rem}
+.logo{width:min(72vw,300px);aspect-ratio:1;justify-self:center}
 .logo img{width:100%;height:100%;display:block}
 @media (min-width:820px){.hero-grid{grid-template-columns:1.3fr 1fr}.logo{justify-self:end;width:340px}}
 section{padding:3.5rem 0}
